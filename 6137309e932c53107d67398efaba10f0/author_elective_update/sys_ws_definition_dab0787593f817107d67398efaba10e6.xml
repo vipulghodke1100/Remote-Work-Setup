@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_definition">
+    <sys_ws_definition action="DELETE">
+        <active>true</active>
+        <base_uri>/api/x_2315923_remote_0/jira_webhook_api</base_uri>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_version>No active default version</default_version>
+        <doc_link/>
+        <enforce_acl>4b2b70b277862110bc5db5b27a5a99d1</enforce_acl>
+        <is_versioned>false</is_versioned>
+        <name>jira webhook api</name>
+        <namespace>x_2315923_remote_0</namespace>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <service_id>jira_webhook_api</service_id>
+        <short_description/>
+        <sys_class_name>sys_ws_definition</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-27 06:13:21</sys_created_on>
+        <sys_id>dab0787593f817107d67398efaba10e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>jira webhook api</sys_name>
+        <sys_package display_value="Remote Work Setup Request " source="x_2315923_remote_0">6137309e932c53107d67398efaba10f0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Remote Work Setup Request ">6137309e932c53107d67398efaba10f0</sys_scope>
+        <sys_update_name>sys_ws_definition_dab0787593f817107d67398efaba10e6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-27 06:13:21</sys_updated_on>
+    </sys_ws_definition>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Remote Work Setup Request ">6137309e932c53107d67398efaba10f0</application>
+        <file_path/>
+        <instance_id>9a6acd06fb2857d80c92f633beefdcb6</instance_id>
+        <instance_name>dev483620</instance_name>
+        <merge_base/>
+        <name>sys_ws_definition_dab0787593f817107d67398efaba10e6</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_definition"><sys_ws_definition action="INSERT_OR_UPDATE"><active>true</active><base_uri>/api/x_2315923_remote_0/jira_webhook_api</base_uri><consumes>application/json,application/xml,text/xml</consumes><consumes_customized>false</consumes_customized><default_version>No active default version</default_version><doc_link/><enforce_acl>4b2b70b277862110bc5db5b27a5a99d1</enforce_acl><is_versioned>false</is_versioned><name>jira webhook api</name><namespace>x_2315923_remote_0</namespace><produces>application/json,application/xml,text/xml</produces><produces_customized>false</produces_customized><service_id>jira_webhook_api</service_id><short_description/><sys_class_name>sys_ws_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-27 06:13:21</sys_created_on><sys_id>dab0787593f817107d67398efaba10e6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>jira webhook api</sys_name><sys_package display_value="Remote Work Setup Request " source="x_2315923_remote_0">6137309e932c53107d67398efaba10f0</sys_package><sys_policy/><sys_scope display_value="Remote Work Setup Request ">6137309e932c53107d67398efaba10f0</sys_scope><sys_update_name>sys_ws_definition_dab0787593f817107d67398efaba10e6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-27 06:13:21</sys_updated_on></sys_ws_definition></record_update>]]></payload>
+        <payload_hash>1378722769</payload_hash>
+        <record_name>jira webhook api</record_name>
+        <reverted_from/>
+        <source>8e7e3456932c53107d67398efaba10db</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-27 06:13:21</sys_created_on>
+        <sys_id>f2d03c7593f817107d67398efaba10d8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a21ba3135c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-27 06:13:21</sys_updated_on>
+        <type>Scripted REST API</type>
+        <update_guid>b2d03c7562f817107216ac63b4ac87d7</update_guid>
+        <update_guid_history>b2d03c7562f817107216ac63b4ac87d7:1378722769</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 06:53:23</sys_created_on>
+        <sys_db_object display_value="" name="sys_ws_definition">sys_ws_definition</sys_db_object>
+        <sys_id>17a0d111b7054b329b290e66be42bfe4</sys_id>
+        <sys_metadata>dab0787593f817107d67398efaba10e6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>jira webhook api</sys_name>
+        <sys_package display_value="Remote Work Setup Request " source="x_2315923_remote_0">6137309e932c53107d67398efaba10f0</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Remote Work Setup Request ">6137309e932c53107d67398efaba10f0</sys_scope>
+        <sys_scope_delete display_value="">5b5a87e9ba6741188a43d18ac2d22529</sys_scope_delete>
+        <sys_update_name>sys_ws_definition_dab0787593f817107d67398efaba10e6</sys_update_name>
+        <sys_update_version display_value="sys_ws_definition_dab0787593f817107d67398efaba10e6">f2d03c7593f817107d67398efaba10d8</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 06:53:23</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
